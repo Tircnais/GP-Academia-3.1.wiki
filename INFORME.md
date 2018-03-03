@@ -10,7 +10,7 @@
  3. **Modelado de la BD**
 
     La Base de Datos fue diseña con POSTGRES por lo que se sugiere usar este motor de BD.
-![BD POSTGRES](https://github.com/programacion-taw-utpl-001/gp31-final-grupo003/blob/master/Modelado%20Aves%20Final%20GP%20Academia.png)
+![BD POSTGRES](https://github.com/Tircnais/GP-Academia-3.1/blob/master/Anexos/Modelado%20Aves.png)
 
  4. **Construcción de la aplicación**
 
