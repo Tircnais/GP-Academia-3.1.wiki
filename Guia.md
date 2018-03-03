@@ -40,7 +40,7 @@
  5. Clonar el proyecto
 
     ```
-    git clone https://github.com/programacion-taw-utpl-001/gp31-final-grupo003.git
+    git clone https://github.com/Tircnais/GP-Academia-3.1.git
     ```
 
  5. Ejecutar el sql para la base de datos
