@@ -16,7 +16,7 @@
 
     Si desea replicar este proyecto visite el enlace que se ha colado abajo, para mayor informacion.
  
-    [Guia](https://github.com/programacion-taw-utpl-001/gp31-final-grupo003/wiki/Guia)
+    [Guia](https://github.com/Tircnais/GP-Academia-3.1/wiki/Guia)
  5. **Conclusiones**
     + Se debe tener especial cuidado al crear la BD, pues el modelo que se generar no distingue caracteres especiales.
     + DJANGO ofrece una manipulación de datos, mas sencilla lo cual no requerie de mucho esfuerzo.
