@@ -29,12 +29,11 @@
  7. **Bibliografia**
 
     - Cristian Aguirre. Correo: ceaguirre6@utpl.edu.ec
-    - Rocio Jaramillo. Correo: rcjaramillo@utpl.edu.ec
 
  8. **Anexos**
 
     - Si al replicar el proyecto, todo marcho bien se puede visualizar la siguiente pantalla como el HOME de la aplicación.
-![Principal Sitio](https://github.com/programacion-taw-utpl-001/gp31-final-grupo003/blob/master/HOME.png?raw=true)
+![Principal Sitio](https://github.com/Tircnais/GP-Academia-3.1/blob/master/Anexos/home.png)
     - Para proceseder a montar la BD, puede hacer uso de la siguiente información.
 [Modelo SQL](https://github.com/programacion-taw-utpl-001/gp31-final-grupo003/blob/master/AvesBD%20PostgreSQL.sql)
     Antes de montar este modelo debe descargar los siguientes archivos, así mismo no olvide cambiar la dirección en la sentencia COPY.
