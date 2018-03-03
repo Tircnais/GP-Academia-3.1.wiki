@@ -35,12 +35,8 @@
     - Si al replicar el proyecto, todo marcho bien se puede visualizar la siguiente pantalla como el HOME de la aplicación.
 ![Principal Sitio](https://github.com/Tircnais/GP-Academia-3.1/blob/master/Anexos/home.png)
     - Para proceseder a montar la BD, puede hacer uso de la siguiente información.
-[Modelo SQL](https://github.com/programacion-taw-utpl-001/gp31-final-grupo003/blob/master/AvesBD%20PostgreSQL.sql)
-    Antes de montar este modelo debe descargar los siguientes archivos, así mismo no olvide cambiar la dirección en la sentencia COPY.
-        + [Carga Datos](https://github.com/programacion-taw-utpl-001/gp31-final-grupo003/blob/master/cargaAves.sql)
-        + [Archivo Aves](https://github.com/programacion-taw-utpl-001/gp31-final-grupo003/blob/master/db-aves-lista.csv)
-        + [Archivo UrlFotos](https://github.com/programacion-taw-utpl-001/gp31-final-grupo003/blob/master/ruta-aves.csv)
+        + [Modelo SQL](https://github.com/Tircnais/GP-Academia-3.1/blob/master/Anexos/modeloDB/ScripAves.sql)
 
     - En caso de tener inconvenientes con la creación de la BD, puede hacer uso del siguiente respaldo.
-[Backup BD](https://github.com/programacion-taw-utpl-001/gp31-final-grupo003/blob/master/BDAves.backup)
+[Backup BD](https://github.com/Tircnais/GP-Academia-3.1/blob/master/Anexos/BDaves.backup)
 
